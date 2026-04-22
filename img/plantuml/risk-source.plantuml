@@ -1,0 +1,50 @@
+@startuml
+left to right direction
+'top to bottom direction
+
+class Thing #silver
+
+package dpv {
+  class Risk
+  class RiskMitigationMeasure
+  class TechnicalOrganisationalMeasure
+  class RiskConcept
+}
+
+package risk {
+  class OrganisationalManagementRisk
+  class OrganisationalRiskConcept
+}
+
+package tosl-risk {
+  class UnfairContractClause #gold
+  class ArbitrationClause #gold
+  class ChoiceOfLawClause #gold
+  class ContentRemovalClause #gold
+  class ContractByUsingClause #gold
+  class JurisdictionClause #gold
+  class LimitationOfLiabilityClause #gold
+  class UnilateralChangeClause #gold
+  class UnilateralTerminationClause #gold
+}
+
+Thing -- Risk : hasRisk >
+TechnicalOrganisationalMeasure <|-- RiskMitigationMeasure
+Risk -- RiskMitigationMeasure : mitigatesRisk <
+RiskMitigationMeasure -- Risk : isMitigatedByMeasure <
+RiskConcept <|-- Risk
+
+OrganisationalManagementRisk <|-- UnfairContractClause
+OrganisationalRiskConcept <|-- OrganisationalManagementRisk
+RiskConcept <|-- OrganisationalRiskConcept
+
+UnfairContractClause <|-- ArbitrationClause
+UnfairContractClause <|-- ChoiceOfLawClause
+UnfairContractClause <|-- ContentRemovalClause
+UnfairContractClause <|-- ContractByUsingClause
+UnfairContractClause <|-- JurisdictionClause
+UnfairContractClause <|-- LimitationOfLiabilityClause
+UnfairContractClause <|-- UnilateralChangeClause
+UnfairContractClause <|-- UnilateralTerminationClause
+
+@enduml

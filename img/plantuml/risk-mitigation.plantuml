@@ -1,0 +1,68 @@
+@startuml
+left to right direction
+'top to bottom direction
+
+class Thing #silver
+
+package dpv {
+  class Risk
+  class RiskMitigationMeasure
+  class TechnicalOrganisationalMeasure
+  class Notice
+  class OrganisationalMeasure
+  class Justification
+}
+
+package justifications {
+  class ExerciseJustification
+}
+
+package tosl-risk {
+  class AccessToCourts #gold
+  class ConsumerResidenceJurisdiction #gold
+  class ConsumerCountryGoverningLaw #gold
+  class DeletionNotice #gold
+  class DeletionJustification #gold
+  class DataRetrievalMechanism #gold
+  class ExplicitConsentControl #gold
+  class RightToCompensation #gold
+  class ChangeNotice #gold
+  class ChangeJustification #gold
+  class ReaffirmConsent #gold
+  class RightToTerminateAfterChange #gold
+  class TerminationNotice #gold
+  class TerminationJustification #gold
+}
+
+Thing -- Risk : hasRisk >
+Thing -- Justification : has Justification >
+TechnicalOrganisationalMeasure <|-- RiskMitigationMeasure
+Risk -- RiskMitigationMeasure : mitigatesRisk <
+RiskMitigationMeasure -- Risk : isMitigatedByMeasure <
+
+RiskMitigationMeasure <|-- AccessToCourts
+RiskMitigationMeasure <|-- ConsumerResidenceJurisdiction
+RiskMitigationMeasure <|-- ConsumerCountryGoverningLaw
+RiskMitigationMeasure <|-- DeletionNotice
+RiskMitigationMeasure <|-- DataRetrievalMechanism
+RiskMitigationMeasure <|-- ExplicitConsentControl
+RiskMitigationMeasure <|-- RightToCompensation
+RiskMitigationMeasure <|-- ChangeNotice
+RiskMitigationMeasure <|-- ReaffirmConsent
+RiskMitigationMeasure <|-- RightToTerminateAfterChange
+RiskMitigationMeasure <|-- TerminationNotice
+
+ExerciseJustification <|-- DeletionJustification
+ExerciseJustification <|-- ChangeJustification
+ExerciseJustification <|-- TerminationJustification
+
+Justification <|-- ExerciseJustification
+
+Notice <|-- DeletionNotice
+Notice <|-- ChangeNotice
+Notice <|-- TerminationNotice
+
+OrganisationalMeasure <|-- Notice
+TechnicalOrganisationalMeasure <|-- OrganisationalMeasure
+
+@enduml

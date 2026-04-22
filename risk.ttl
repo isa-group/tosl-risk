@@ -3,7 +3,6 @@
 @prefix dcterms:       <http://purl.org/dc/terms/> .
 @prefix foaf:          <http://xmlns.com/foaf/0.1/> .
 @prefix odrl:          <http://www.w3.org/ns/odrl/2/> .
-@prefix tosl-risk:     <https://w3id.org/tosl-risk#> .
 @prefix owl:           <http://www.w3.org/2002/07/owl#> .
 @prefix rdf:           <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs:          <http://www.w3.org/2000/01/rdf-schema#> .
@@ -15,9 +14,27 @@
 @prefix risk: <https://w3id.org/dpv/risk#> .
 @prefix justifications: <https://w3id.org/dpv/justifications#> .
 
+@prefix tosl-risk:     <https://w3id.org/tosl/risk#> .
+
 # ---------------- Ontology Metadata ------------------ #
 
-# WILL BE INCLUDED IN CAMERA-READY
+<https://w3id.org/tosl/risk#> a owl:Ontology ;
+        dcterms:title "TOSL Risk Ontology"@en ;
+        rdfs:label "TOSL Risk Ontology"@en ;
+        vann:preferredNamespacePrefix "tosl-risk" ;
+        vann:preferredNamespaceUri "https://w3id.org/tosl/risk#";
+        dcterms:created "2026-03-14"^^xsd:date ;
+        dcterms:issued "2026-03-14"^^xsd:date ;
+        dcterms:modified "2026-04-22"^^xsd:date ;
+        owl:versionInfo "1.0" ;
+        dcterms:contributor "ISAGroup" ;
+        dcterms:creator "Elena Molino", "Jos De Roo", "Beatriz Esteves", "Jose Maria Garcia", "Antonio Ruiz" ;
+        rdfs:comment "Ontology module for representing risks, unfair contractual clauses, and mitigation measures in Terms of Service (ToS) agreements."@en ;
+        dcterms:abstract "An ontology module for representing risks in ToS, focusing on potentially unfair terms and their mitigation, based on TOSL and DPV."@en ;
+        dcterms:description "The ontology describes risks linked to potentially unfair terms in ToS. It models these terms as sources of risk and links them to impacts and mitigation measures, supporting their identification, assessment, and inference in ODRL policies."@en ;        
+        dcterms:source <http://www.w3.org/ns/odrl/2/>, <https://w3id.org/dpv>, <https://w3id.org/tosl> ;
+        dcterms:license <https://dalicc.net/licenselibrary/CC-BY-4.0> .
+
 
 # ---------------- Risk Sources ------------------ #
 

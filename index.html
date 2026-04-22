@@ -2011,15 +2011,108 @@ c-[il] { color: #000000 } /* Literal.Number.Integer.Long */
     c-[il] { color: #657b83 } /* Literal.Number.Integer.Long */
 }
 </style>
- <body class="h-entry">
+<script id="initialUserConfig" type="application/json">{
+  "publishDate": "2026-03-14",
+  "modificationDate": "2026-03-14",
+  "group": "ISA-Group",
+  "github": "https://github.com/isa-group/tosl-risk",
+  "shortName": "tosl-risk",
+  "authors": [
+    {
+      "name": "Elena Molino Peña",
+      "url": "https://github.com/elenamolino"
+    },
+	{
+	  "name": "Jos De Roo",
+	  "url": "https://github.com/josd"
+    },
+    {
+      "name": "Beatriz Esteves",
+      "url": "https://github.com/besteves4"
+    },
+    {
+      "name": "José María García",
+      "url": "https://github.com/josemgarcia"
+    },
+    {
+      "name": "Antonio Ruiz Cortés",
+      "url": "https://github.com/antonioruizcortes"
+    }
+  ],
+  "logos": [
+    {
+    }
+  ],
+  "otherLinks": [
+    {
+      "key": "Download Serialization",
+      "data": [
+        {
+          "value": "TOSL Risk ttl",
+          "href": "https://raw.githubusercontent.com/isa-group/tosl-risk/refs/heads/main/risk.ttl"
+        }
+      ]
+    },
+    {
+      "key": "License",
+      "data": [
+        {
+          "value": "license",
+          "href": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ]
+    }
+  ],
+  "publishISODate": "2024-12-19T00:00:00.000Z",
+  "generatedSubtitle": "19 December 2024"
+}</script>
+ <body class="h-entry informative">
   <div class="head">
    <p data-fill-with="logo"></p>
    <h1 class="p-name no-ref" id="title">Risk Extension for Unfair Terms</h1>
    <h2 class="no-num no-toc no-ref heading settled" id="profile-and-date"><span class="content">Living Document, <time class="dt-updated" datetime="2026-03-14">14 March 2026</time></span></h2>
    <div data-fill-with="spec-metadata">
     <dl>
-     <dt class="editor">Editor:
-     <dd class="editor p-author h-card vcard"><span class="p-name fn">Anonymous</span>
+     <dt class="editor">Editors:</dt>
+		<dd class="editor p-author h-card vcard">
+        <a class="u-url url p-name fn" href="https://github.com/elenamolino">Elena Molino Peña</a>
+		(<a class="p-org org h-org h-card" href="https://score.us.es/">SCORE, Universidad de Sevilla</a>)
+      </dd>
+	  <dd class="editor p-author h-card vcard">
+        <a class="u-url url p-name fn" href="https://github.com/josd">Jos De Roo</a>
+		(<a class="p-org org h-org h-card" href="https://idlab.ugent.be/">IDLab, Ghent University - imec</a>)
+      </dd>
+      <dd class="editor p-author h-card vcard">
+        <a class="u-url url p-name fn" href="https://github.com/besteves4">Beatriz Esteves</a>
+		(<a class="p-org org h-org h-card" href="https://idlab.ugent.be/">IDLab, Ghent University - imec</a>)
+      </dd>
+      <dd class="editor p-author h-card vcard">
+        <a class="u-url url p-name fn" href="https://github.com/josemgarcia">José María García</a>
+		(<a class="p-org org h-org h-card" href="https://score.us.es/">SCORE, Universidad de Sevilla</a>)
+      </dd>
+      <dd class="editor p-author h-card vcard">
+        <a class="u-url url p-name fn" href="https://github.com/antonioruizcortes">Antonio Ruiz Cortés</a>
+		(<a class="p-org org h-org h-card" href="https://score.us.es/">SCORE, Universidad de Sevilla</a>)
+      </dd>
+   <dt>Feedback:</dt>
+      <dd>
+        <a href="https://github.com/isa-group/tosl-risk">GitHub isa-group/tosl-risk</a>
+        (<a href="https://github.com/isa-group/tosl-risk/pulls/">pull requests</a>,
+        <a href="https://github.com/isa-group/tosl-risk/issues/new/choose">new issue</a>,
+        <a href="https://github.com/isa-group/tosl-risk/issues/">open issues</a>)
+      </dd>
+
+      <dt>Download Serialization</dt>
+      <dd>
+        <a href="https://raw.githubusercontent.com/isa-group/tosl-risk/refs/heads/main/risk.ttl" target="_blank"><img
+            src="https://img.shields.io/badge/Format-TTL-blue.svg"></a>
+      </dd>
+      <dt>License</dt>
+      <dd>
+        <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank">
+          <img src="https://img.shields.io/badge/License-CC--BY%204.0-green" alt="CC-BY 4.0">
+        </a>
+      </dd>
     </dl>
    </div>
    <div data-fill-with="warning"></div>
@@ -2066,7 +2159,7 @@ As such, building on the <a href="https://w3id.org/dpv#">DPV</a> specification a
    <p>Commonly used namespace prefixes used in this specification:</p>
 <pre class="language-turtle highlight"><c- k>@prefix</c-> <c- nn>dcterms:</c->        <c- g>&lt;http://purl.org/dc/terms/></c-> <c- p>.</c->
 <c- k>@prefix</c-> <c- nn>rdf:</c->            <c- g>&lt;http://www.w3.org/1999/02/22-rdf-syntax-ns#></c-> <c- p>.</c->
-<c- k>@prefix</c-> <c- nn>tosl-risk:</c->      <c- g>&lt;https://w3id.org/tosl-risk#></c-> <c- p>.</c->
+<c- k>@prefix</c-> <c- nn>tosl-risk:</c->      <c- g>&lt;https://w3id.org/tosl/risk#></c-> <c- p>.</c->
 <c- k>@prefix</c-> <c- nn>dpv:</c->            <c- g>&lt;https://w3id.org/dpv#></c-> <c- p>.</c->
 <c- k>@prefix</c-> <c- nn>risk:</c->           <c- g>&lt;https://w3id.org/dpv/risk#></c-> <c- p>.</c->
 <c- k>@prefix</c-> <c- nn>justifications:</c-> <c- g>&lt;https://w3id.org/dpv/justifications#></c-> <c- p>.</c->
@@ -2081,7 +2174,7 @@ As such, building on the <a href="https://w3id.org/dpv#">DPV</a> specification a
     <tbody>
      <tr>
       <th>IRI
-      <td><a href="https://w3id.org/tosl-risk#UnfairContractClause">https://w3id.org/tosl-risk#UnfairContractClause</a>
+      <td><a href="https://w3id.org/tosl/risk#UnfairContractClause">https://w3id.org/tosl/risk#UnfairContractClause</a>
      <tr>
       <th>Label
       <td>Unfair Contract Clause
@@ -2099,7 +2192,7 @@ As such, building on the <a href="https://w3id.org/dpv#">DPV</a> specification a
     <tbody>
      <tr>
       <th>IRI
-      <td><a href="https://w3id.org/tosl-risk#ArbitrationClause">https://w3id.org/tosl-risk#ArbitrationClause</a>
+      <td><a href="https://w3id.org/tosl/risk#ArbitrationClause">https://w3id.org/tosl/risk#ArbitrationClause</a>
      <tr>
       <th>Label
       <td>Arbitration Clause
@@ -2111,7 +2204,7 @@ As such, building on the <a href="https://w3id.org/dpv#">DPV</a> specification a
       <td>Clause requiring the consumer to resolve disputes through arbitration before initiating legal proceedings
      <tr>
       <th>Parent
-      <td><a href="https://w3id.org/tosl-risk#UnfairContractClause">tosl-risk:UnfairContractClause</a>
+      <td><a href="https://w3id.org/tosl/risk#UnfairContractClause">tosl-risk:UnfairContractClause</a>
      <tr>
       <th>Source
       <td>Annex UCTD. 1(q)
@@ -2120,7 +2213,7 @@ As such, building on the <a href="https://w3id.org/dpv#">DPV</a> specification a
     <tbody>
      <tr>
       <th>IRI
-      <td><a href="https://w3id.org/tosl-risk#ChoiceOfLawClause">https://w3id.org/tosl-risk#ChoiceOfLawClause</a>
+      <td><a href="https://w3id.org/tosl/risk#ChoiceOfLawClause">https://w3id.org/tosl/risk#ChoiceOfLawClause</a>
      <tr>
       <th>Label
       <td>Choice of Law Clause
@@ -2132,7 +2225,7 @@ As such, building on the <a href="https://w3id.org/dpv#">DPV</a> specification a
       <td>Clause establishing that disputes are governed by the law of a jurisdiction different from the consumer’s place of residence
      <tr>
       <th>Parent
-      <td><a href="https://w3id.org/tosl-risk#UnfairContractClause">tosl-risk:UnfairContractClause</a>
+      <td><a href="https://w3id.org/tosl/risk#UnfairContractClause">tosl-risk:UnfairContractClause</a>
      <tr>
       <th>Source
       <td>Article 3(1) UCTD and Article 6 (2) UCTD
@@ -2141,7 +2234,7 @@ As such, building on the <a href="https://w3id.org/dpv#">DPV</a> specification a
     <tbody>
      <tr>
       <th>IRI
-      <td><a href="https://w3id.org/tosl-risk#ContentRemovalClause">https://w3id.org/tosl-risk#ContentRemovalClause</a>
+      <td><a href="https://w3id.org/tosl/risk#ContentRemovalClause">https://w3id.org/tosl/risk#ContentRemovalClause</a>
      <tr>
       <th>Label
       <td>Content Removal Clause
@@ -2153,7 +2246,7 @@ As such, building on the <a href="https://w3id.org/dpv#">DPV</a> specification a
       <td>Clause allowing the provider to unilaterally remove consumer’s content
      <tr>
       <th>Parent
-      <td><a href="https://w3id.org/tosl-risk#UnfairContractClause">tosl-risk:UnfairContractClause</a>
+      <td><a href="https://w3id.org/tosl/risk#UnfairContractClause">tosl-risk:UnfairContractClause</a>
      <tr>
       <th>Source
       <td>GDPR and CJEU
@@ -2162,7 +2255,7 @@ As such, building on the <a href="https://w3id.org/dpv#">DPV</a> specification a
     <tbody>
      <tr>
       <th>IRI
-      <td><a href="https://w3id.org/tosl-risk#ContractByUsingClause">https://w3id.org/tosl-risk#ContractByUsingClause</a>
+      <td><a href="https://w3id.org/tosl/risk#ContractByUsingClause">https://w3id.org/tosl/risk#ContractByUsingClause</a>
      <tr>
       <th>Label
       <td>Contract by Using Clause
@@ -2174,7 +2267,7 @@ As such, building on the <a href="https://w3id.org/dpv#">DPV</a> specification a
       <td>Clause stating that the contractual terms are accepted through the consumer’s use of the service
      <tr>
       <th>Parent
-      <td><a href="https://w3id.org/tosl-risk#UnfairContractClause">tosl-risk:UnfairContractClause</a>
+      <td><a href="https://w3id.org/tosl/risk#UnfairContractClause">tosl-risk:UnfairContractClause</a>
      <tr>
       <th>Source
       <td>Annex UCTD. 1(i)
@@ -2183,7 +2276,7 @@ As such, building on the <a href="https://w3id.org/dpv#">DPV</a> specification a
     <tbody>
      <tr>
       <th>IRI
-      <td><a href="https://w3id.org/tosl-risk#JurisdictionClause">https://w3id.org/tosl-risk#JurisdictionClause</a>
+      <td><a href="https://w3id.org/tosl/risk#JurisdictionClause">https://w3id.org/tosl/risk#JurisdictionClause</a>
      <tr>
       <th>Label
       <td>Jurisdiction Clause
@@ -2195,7 +2288,7 @@ As such, building on the <a href="https://w3id.org/dpv#">DPV</a> specification a
       <td>Clause requiring disputes to be resolved outside the consumer’s country of residence
      <tr>
       <th>Parent
-      <td><a href="https://w3id.org/tosl-risk#UnfairContractClause">tosl-risk:UnfairContractClause</a>
+      <td><a href="https://w3id.org/tosl/risk#UnfairContractClause">tosl-risk:UnfairContractClause</a>
      <tr>
       <th>Source
       <td>Article 3(1) UCTD
@@ -2204,7 +2297,7 @@ As such, building on the <a href="https://w3id.org/dpv#">DPV</a> specification a
     <tbody>
      <tr>
       <th>IRI
-      <td><a href="https://w3id.org/tosl-risk#LimitationOfLiabilityClause">https://w3id.org/tosl-risk#LimitationOfLiabilityClause</a>
+      <td><a href="https://w3id.org/tosl/risk#LimitationOfLiabilityClause">https://w3id.org/tosl/risk#LimitationOfLiabilityClause</a>
      <tr>
       <th>Label
       <td>Limitation of Liability Clause
@@ -2216,7 +2309,7 @@ As such, building on the <a href="https://w3id.org/dpv#">DPV</a> specification a
       <td>Clause limiting the provider’s responsibility for damages or losses incurred by the consumer while using the service
      <tr>
       <th>Parent
-      <td><a href="https://w3id.org/tosl-risk#UnfairContractClause">tosl-risk:UnfairContractClause</a>
+      <td><a href="https://w3id.org/tosl/risk#UnfairContractClause">tosl-risk:UnfairContractClause</a>
      <tr>
       <th>Source
       <td>Annex UCTD. 1(b)
@@ -2225,7 +2318,7 @@ As such, building on the <a href="https://w3id.org/dpv#">DPV</a> specification a
     <tbody>
      <tr>
       <th>IRI
-      <td><a href="https://w3id.org/tosl-risk#UnilateralChangeClause">https://w3id.org/tosl-risk#UnilateralChangeClause</a>
+      <td><a href="https://w3id.org/tosl/risk#UnilateralChangeClause">https://w3id.org/tosl/risk#UnilateralChangeClause</a>
      <tr>
       <th>Label
       <td>Unilateral Change Clause
@@ -2237,7 +2330,7 @@ As such, building on the <a href="https://w3id.org/dpv#">DPV</a> specification a
       <td>Clause allowing the provider to unilaterally modify the contract or the service
      <tr>
       <th>Parent
-      <td><a href="https://w3id.org/tosl-risk#UnfairContractClause">tosl-risk:UnfairContractClause</a>
+      <td><a href="https://w3id.org/tosl/risk#UnfairContractClause">tosl-risk:UnfairContractClause</a>
      <tr>
       <th>Source
       <td>Annex UCTD. 1(j and k)
@@ -2246,7 +2339,7 @@ As such, building on the <a href="https://w3id.org/dpv#">DPV</a> specification a
     <tbody>
      <tr>
       <th>IRI
-      <td><a href="https://w3id.org/tosl-risk#UnilateralTerminationClause">https://w3id.org/tosl-risk#UnilateralTerminationClause</a>
+      <td><a href="https://w3id.org/tosl/risk#UnilateralTerminationClause">https://w3id.org/tosl/risk#UnilateralTerminationClause</a>
      <tr>
       <th>Label
       <td>Unilateral Termination Clause
@@ -2258,7 +2351,7 @@ As such, building on the <a href="https://w3id.org/dpv#">DPV</a> specification a
       <td>Clause allowing the provider to unilaterally terminate the contract or access to the service
      <tr>
       <th>Parent
-      <td><a href="https://w3id.org/tosl-risk#UnfairContractClause">tosl-risk:UnfairContractClause</a>
+      <td><a href="https://w3id.org/tosl/risk#UnfairContractClause">tosl-risk:UnfairContractClause</a>
      <tr>
       <th>Source
       <td>Annex UCTD. 1(f and g)
@@ -2272,7 +2365,7 @@ As such, building on the <a href="https://w3id.org/dpv#">DPV</a> specification a
     <tbody>
      <tr>
       <th>IRI
-      <td><a href="https://w3id.org/tosl-risk#DeletionJustification">https://w3id.org/tosl-risk#DeletionJustification</a>
+      <td><a href="https://w3id.org/tosl/risk#DeletionJustification">https://w3id.org/tosl/risk#DeletionJustification</a>
      <tr>
       <th>Label
       <td>Deletion Justification
@@ -2290,7 +2383,7 @@ As such, building on the <a href="https://w3id.org/dpv#">DPV</a> specification a
     <tbody>
      <tr>
       <th>IRI
-      <td><a href="https://w3id.org/tosl-risk#ChangeJustification">https://w3id.org/tosl-risk#ChangeJustification</a>
+      <td><a href="https://w3id.org/tosl/risk#ChangeJustification">https://w3id.org/tosl/risk#ChangeJustification</a>
      <tr>
       <th>Label
       <td>Deletion Justification
@@ -2311,7 +2404,7 @@ As such, building on the <a href="https://w3id.org/dpv#">DPV</a> specification a
     <tbody>
      <tr>
       <th>IRI
-      <td><a href="https://w3id.org/tosl-risk#TerminationJustification">https://w3id.org/tosl-risk#TerminationJustification</a>
+      <td><a href="https://w3id.org/tosl/risk#TerminationJustification">https://w3id.org/tosl/risk#TerminationJustification</a>
      <tr>
       <th>Label
       <td>Termination Justification
@@ -2332,7 +2425,7 @@ As such, building on the <a href="https://w3id.org/dpv#">DPV</a> specification a
     <tbody>
      <tr>
       <th>IRI
-      <td><a href="https://w3id.org/tosl-risk#AccessToCourts">https://w3id.org/tosl-risk#AccessToCourts</a>
+      <td><a href="https://w3id.org/tosl/risk#AccessToCourts">https://w3id.org/tosl/risk#AccessToCourts</a>
      <tr>
       <th>Label
       <td>Access to Courts
@@ -2353,7 +2446,7 @@ As such, building on the <a href="https://w3id.org/dpv#">DPV</a> specification a
     <tbody>
      <tr>
       <th>IRI
-      <td><a href="https://w3id.org/tosl-risk#ConsumerResidenceJurisdiction">https://w3id.org/tosl-risk#ConsumerResidenceJurisdiction</a>
+      <td><a href="https://w3id.org/tosl/risk#ConsumerResidenceJurisdiction">https://w3id.org/tosl/risk#ConsumerResidenceJurisdiction</a>
      <tr>
       <th>Label
       <td>Consumer Residence Jurisdiction
@@ -2368,7 +2461,7 @@ As such, building on the <a href="https://w3id.org/dpv#">DPV</a> specification a
     <tbody>
      <tr>
       <th>IRI
-      <td><a href="https://w3id.org/tosl-risk#ConsumerCountryGoverningLaw">https://w3id.org/tosl-risk#ConsumerCountryGoverningLaw</a>
+      <td><a href="https://w3id.org/tosl/risk#ConsumerCountryGoverningLaw">https://w3id.org/tosl/risk#ConsumerCountryGoverningLaw</a>
      <tr>
       <th>Label
       <td>Consumer Country Governing Law
@@ -2383,7 +2476,7 @@ As such, building on the <a href="https://w3id.org/dpv#">DPV</a> specification a
     <tbody>
      <tr>
       <th>IRI
-      <td><a href="https://w3id.org/tosl-risk#DeletionNotice">https://w3id.org/tosl-risk#DeletionNotice</a>
+      <td><a href="https://w3id.org/tosl/risk#DeletionNotice">https://w3id.org/tosl/risk#DeletionNotice</a>
      <tr>
       <th>Label
       <td>Deletion Notice
@@ -2401,7 +2494,7 @@ As such, building on the <a href="https://w3id.org/dpv#">DPV</a> specification a
     <tbody>
      <tr>
       <th>IRI
-      <td><a href="https://w3id.org/tosl-risk#DataRetrievalMechanism">https://w3id.org/tosl-risk#DataRetrievalMechanism</a>
+      <td><a href="https://w3id.org/tosl/risk#DataRetrievalMechanism">https://w3id.org/tosl/risk#DataRetrievalMechanism</a>
      <tr>
       <th>Label
       <td>Data Retrieval Mechanism
@@ -2416,7 +2509,7 @@ As such, building on the <a href="https://w3id.org/dpv#">DPV</a> specification a
     <tbody>
      <tr>
       <th>IRI
-      <td><a href="https://w3id.org/tosl-risk#ExplicitConsentControl">https://w3id.org/tosl-risk#ExplicitConsentControl</a>
+      <td><a href="https://w3id.org/tosl/risk#ExplicitConsentControl">https://w3id.org/tosl/risk#ExplicitConsentControl</a>
      <tr>
       <th>Label
       <td>Explicit Consent Control
@@ -2434,7 +2527,7 @@ As such, building on the <a href="https://w3id.org/dpv#">DPV</a> specification a
     <tbody>
      <tr>
       <th>IRI
-      <td><a href="https://w3id.org/tosl-risk#RightToCompensation">https://w3id.org/tosl-risk#RightToCompensation</a>
+      <td><a href="https://w3id.org/tosl/risk#RightToCompensation">https://w3id.org/tosl/risk#RightToCompensation</a>
      <tr>
       <th>Label
       <td>Right to Compensation
@@ -2452,7 +2545,7 @@ As such, building on the <a href="https://w3id.org/dpv#">DPV</a> specification a
     <tbody>
      <tr>
       <th>IRI
-      <td><a href="https://w3id.org/tosl-risk#ChangeNotice">https://w3id.org/tosl-risk#ChangeNotice</a>
+      <td><a href="https://w3id.org/tosl/risk#ChangeNotice">https://w3id.org/tosl/risk#ChangeNotice</a>
      <tr>
       <th>Label
       <td>Change Notice
@@ -2470,7 +2563,7 @@ As such, building on the <a href="https://w3id.org/dpv#">DPV</a> specification a
     <tbody>
      <tr>
       <th>IRI
-      <td><a href="https://w3id.org/tosl-risk#ReaffirmConsent">https://w3id.org/tosl-risk#ReaffirmConsent</a>
+      <td><a href="https://w3id.org/tosl/risk#ReaffirmConsent">https://w3id.org/tosl/risk#ReaffirmConsent</a>
      <tr>
       <th>Label
       <td>Reaffirm Consent
@@ -2485,7 +2578,7 @@ As such, building on the <a href="https://w3id.org/dpv#">DPV</a> specification a
     <tbody>
      <tr>
       <th>IRI
-      <td><a href="https://w3id.org/tosl-risk#RightToTerminateAfterChange">https://w3id.org/tosl-risk#RightToTerminateAfterChange</a>
+      <td><a href="https://w3id.org/tosl/risk#RightToTerminateAfterChange">https://w3id.org/tosl/risk#RightToTerminateAfterChange</a>
      <tr>
       <th>Label
       <td>Right to Terminate After Change
@@ -2500,7 +2593,7 @@ As such, building on the <a href="https://w3id.org/dpv#">DPV</a> specification a
     <tbody>
      <tr>
       <th>IRI
-      <td><a href="https://w3id.org/tosl-risk#TerminationNotice">https://w3id.org/tosl-risk#TerminationNotice</a>
+      <td><a href="https://w3id.org/tosl/risk#TerminationNotice">https://w3id.org/tosl/risk#TerminationNotice</a>
      <tr>
       <th>Label
       <td>Termination Notice
